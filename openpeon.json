@@ -1,0 +1,139 @@
+{
+    "cesp_version": "1.0",
+    "name": "zelda-a-link-to-the-past",
+    "display_name": "Zelda: A Link to the Past Sound Pack",
+    "version": "1.0.0",
+    "description": "Selected sound effects, jingles and music snippets from The Legend of Zelda: A Link to the Past",
+    "author": {
+        "name": "Henning Rokling",
+        "github": "hrokling"
+    },
+    "license": "CC-BY-NC-4.0",
+    "language": "en",
+    "categories": {
+        "session.start": {
+            "sounds": [
+                {
+                    "file": "sounds/forest_start.wav",
+                    "label": "Forest (Start)"
+                },
+                {
+                    "file": "sounds/guessing_game_house_start.wav",
+                    "label": "Guessing Game House (Start)"
+                },
+                {
+                    "file": "sounds/prayer_1.wav",
+                    "label": "Prayer 1"
+                },
+                {
+                    "file": "sounds/the_goddess_appears_start.wav",
+                    "label": "The Goddess Appears (Start)"
+                }
+            ]
+        },
+        "task.acknowledge": {
+            "sounds": [
+                {
+                    "file": "sounds/crystal_start.wav",
+                    "label": "Crystal (Start)"
+                },
+                {
+                    "file": "sounds/item_get_1.wav",
+                    "label": "Item Get 1"
+                },
+                {
+                    "file": "sounds/message_finish.wav",
+                    "label": "Message Finish"
+                },
+                {
+                    "file": "sounds/opening_demo_start.wav",
+                    "label": "Opening Demo (Start)"
+                },
+                {
+                    "file": "sounds/select_screen_start.wav",
+                    "label": "Select Screen (Start)"
+                }
+            ]
+        },
+        "task.complete": {
+            "sounds": [
+                {
+                    "file": "sounds/boss_clear_fanfare.wav",
+                    "label": "Boss Clear Fanfare"
+                },
+                {
+                    "file": "sounds/princess_zelda_rescue_start.wav",
+                    "label": "Princess Zelda Rescue (Start)"
+                },
+                {
+                    "file": "sounds/title_start.wav",
+                    "label": "Title (Start)"
+                },
+                {
+                    "file": "sounds/triforce_chamber_start.wav",
+                    "label": "Triforce Chamber (Start)"
+                }
+            ]
+        },
+        "task.error": {
+            "sounds": [
+                {
+                    "file": "sounds/bomb_explode.wav",
+                    "label": "Bomb Explode"
+                },
+                {
+                    "file": "sounds/church_start.wav",
+                    "label": "Church (Start)"
+                },
+                {
+                    "file": "sounds/sanctuary_dungeon_start.wav",
+                    "label": "Sanctuary Dungeon (Start)"
+                }
+            ]
+        },
+        "input.required": {
+            "sounds": [
+                {
+                    "file": "sounds/chest_appears_1.wav",
+                    "label": "Chest Appears 1"
+                },
+                {
+                    "file": "sounds/fairy.wav",
+                    "label": "Fairy"
+                },
+                {
+                    "file": "sounds/flute_1.wav",
+                    "label": "Flute 1"
+                },
+                {
+                    "file": "sounds/secret.wav",
+                    "label": "Secret"
+                }
+            ]
+        },
+        "resource.limit": {
+            "sounds": [
+                {
+                    "file": "sounds/crystal.wav",
+                    "label": "Crystal"
+                },
+                {
+                    "file": "sounds/link_falls.wav",
+                    "label": "Link Falls"
+                }
+            ]
+        },
+        "user.spam": {
+            "sounds": [
+                {
+                    "file": "sounds/cucco.wav",
+                    "label": "Cucco"
+                },
+                {
+                    "file": "sounds/low_hp.wav",
+                    "label": "Low HP"
+                }
+            ]
+        }
+    }
+}
